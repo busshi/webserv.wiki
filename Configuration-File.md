@@ -233,8 +233,13 @@ Then the printed value will be `2` as this is the nearest value now that `some_c
 
 # Available directives
 
-| Directive Name  | Syntax                                       | context        | type  |
-|-----------------|--------------------------------------------- |----------------|-------|
-| listen          | `listen [<IPv4>:]port`                         | BLOCK_SERVER   | value |
-| autoindex       | `autoindex on\|off`                           | ANY            | value |
-| upload_max_size | `upload_max_size <number>[k[b] \| m[b]]`       | ANY            | value |
+| Directive Name       | Syntax                                         | context        | type  |
+|--------------------- |----------------------------------------------- |----------------|-------|
+| listen               | `listen [<IPv4>:]port`                         | BLOCK_SERVER   | value |
+| autoindex            | `autoindex on\|off`                            | ANY            | value |
+| upload_max_size      | `upload_max_size <number>[k[b] \| m[b]]`       | ANY            | value |
+| client_body_max_size | `client_body__max_size <number>[k[b] \| m[b]]` | ANY            | value |
+| server               | `server`                                       | BLOCK_GLOBAL   | block |
+| location             | `location <path>`                              | BLOCK_LOCATION | block |
+| root                 | `root <path>`                                  | BLOCK_SERVER   | value |
+| method               | `method GET\|POST\|PUT\|DELETE`                | BLOCK_SERVER   | block |
