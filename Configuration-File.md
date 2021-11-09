@@ -25,11 +25,11 @@ server {
 
 This should give approximatively the same result whether `nginx` or our `webserv` is used.
 
-### File format rules
+## File format rules
 
 >As there is no official specification for the file format `nginx` uses, our version may slightly differ, which is not an issue.
 
-#### Lexer rules
+### Lexer rules
 
 The lexer is responsible for validating the grammatical structure of the configuration file.
 
