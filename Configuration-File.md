@@ -243,3 +243,6 @@ Then the printed value will be `2` as this is the nearest value now that `some_c
 | location             | `location <path>`                              | BLOCK_LOCATION | block |
 | root                 | `root <path>`                                  | BLOCK_SERVER   | value |
 | method               | `method GET\|POST\|PUT\|DELETE`                | BLOCK_SERVER   | block |
+| file_upload_dir      | `file_upload_dir <path>`                       | ANY            | value |
+| default_error_file   | `default_error_file <path>`                    | ANY            | value |
+| index                | `index <filename-1> <filename-2> <filename-x>` | BLOCK_SERVER   | value |
