@@ -1,6 +1,6 @@
 Such as any HTTP server, our `webserv` needs a configuration file to operate.
 
-# File format
+# Configuration file format
 
 ## Example configuration
 
@@ -23,11 +23,10 @@ server {
 }
 ```
 
-This should give approximatively the same result whether `nginx` or our `webserv` is used.
-
 ## File format rules
 
 >As there is no official specification for the file format `nginx` uses, our version may slightly differ, which is not an issue.
+(It is not expected to reproduce the same configuration language anyway)
 
 ### Lexer rules
 
