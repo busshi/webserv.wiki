@@ -230,3 +230,11 @@ server {
 ```
 
 Then the printed value will be `2` as this is the nearest value now that `some_config` is no longer defined in the `server` block. This may become really handy for some configuration options that are able to defined at multiple scope levels.
+
+# Available directives
+
+| Directive Name  | Syntax                                       | context        | type  |
+|-----------------|--------------------------------------------- |----------------|-------|
+| listen          | `listen [<IPv4>:]port`                         | BLOCK_SERVER   | value |
+| autoindex       | `autoindex on\|off`                           | ANY            | value |
+| upload_max_size | `upload_max_size <number>[k[b] \| m[b]]`       | ANY            | value |
