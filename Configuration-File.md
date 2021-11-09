@@ -125,9 +125,9 @@ One convenient way to start webserv with a given set of environment variable wou
 ROOT_S1=/var/www/html/portfolio; ROOT_S2=/var/www/html/blog ./webserv ./asset/config/example1.conf
 ```
 
-## How parsing is done, and data actually used
+# How parsing is done, and data actually used
 
-### Data representation
+## Data representation
 
 Each configuration item (block or non-block) shares the same underlying structure, and is represented as a simple C++ class:
 
@@ -143,7 +143,7 @@ struct ConfigItem {
 
 As shown by the above structure, the block system is put in place by creating a vector of `ConfigItem` in each `ConfigItem`. If a `ConfigItem` has at least one child, then it means that it is a block, because only blocks are capable of holding other items. The `type` is used to know which block - if it is a block - it is.
 
-### Using the data
+## Using the data
 
 In reality, the `ConfigItem` is a way more complex class that bundles several methods in order to easily access its child or parent elements.
 
@@ -160,7 +160,7 @@ During the load process, a `Lexer::LexerException` or a `ConfigParser::ParserExc
 The returned `ConfigItem*` is a pointer to the global scope of the configuration, which therefore holds the whole configuration.
 
 
-#### findBlocks
+### findBlocks
 
 Helper method that returns a `ConfigItem*` vector holding all the blocks of a given type that are direct children of the current block. The `ConfigItem` on which this method is called must therefore be a block otherwise an exception is thrown.
 
@@ -176,7 +176,7 @@ for (std::vector<ConfigItem*>::const_iterator ite = serverBlocks.begin();
 }
 ```
 
-#### findAtomInBlock
+### findAtomInBlock
 
 Retrieve a given `ConfigItem*` inside the block item on which this method is called.
 
@@ -190,7 +190,7 @@ if (globalAutoindex) {
 }
 ```
 
-#### findNearestAtom
+### findNearestAtom
 
 Retrieve the *nearest* configuration item which may apply to the one on which this method is called.
 
