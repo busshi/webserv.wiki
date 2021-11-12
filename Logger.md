@@ -14,5 +14,11 @@ This would output "This is some really useful information: I'm 42 years old" in 
 
 ## Printing timestamp
 
-The static member function `Logger::
+The static member function `Logger::getTimestamp` returns the current timestamp. For example, given that current date is 2021/11/11 01:29 AM
+the returned timestamp would be `[2021-11-11-01-29-00]`.
 
+Below is an example of how it would typically be used:
+
+```cpp
+generalLogger << Logger::getTimestamp() << " Oh my dog something happened!\n"';
+```
