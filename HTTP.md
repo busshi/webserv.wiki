@@ -18,3 +18,16 @@ HTTP::StatusCode codeByInteger = HTTP::toStatusCode(400);
 std::cout << std::boolalpha << (codeByEnum == codeByInteger) << std::endl;
 ```
 This code will output `true` because these two status codes, although obtained differently, are the same.
+
+Alternatively, it is possible to get a string that describes the status code (in case the status code exists) by using the `HTTP::toStatusCodeString` function:
+
+```cpp
+std::cout << toStatusCodeString(200) << std::endl;
+```
+Would output "Request processed successfully".
+
+If `toStatusCodeString` is passed an unknown status code, it will:
+- return the empty string (`""`) **ONLY IF** `100 <= statusCode <= 599`
+- produce an undefined behavior (very likely going to be a segmentation fault) in case status code is out of the above range.
+
+In short: **never attempt to make a string from a status code that is less than 100 or greater than 599**. 
