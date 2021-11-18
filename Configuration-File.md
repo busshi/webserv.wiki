@@ -238,7 +238,7 @@ Then the printed value will be `2` as this is the nearest value now that `some_c
 | listen               | `listen [<IPv4>:]port`                         | BLOCK_SERVER   | value |
 | autoindex            | `autoindex on\|off`                            | ANY            | value |
 | upload_max_size      | `upload_max_size <number>[k[b] \| m[b]]`       | ANY            | value |
-| client_body_max_size | `client_body__max_size <number>[k[b] \| m[b]]` | ANY            | value |
+| client_body_max_size | `client_body_max_size <number>[k[b] \| m[b]]`  | ANY            | value |
 | server               | `server`                                       | BLOCK_GLOBAL   | block |
 | location             | `location <path>`                              | BLOCK_LOCATION | block |
 | root                 | `root <path>`                                  | BLOCK_SERVER   | value |
@@ -246,4 +246,4 @@ Then the printed value will be `2` as this is the nearest value now that `some_c
 | file_upload_dir      | `file_upload_dir <path>`                       | ANY            | value |
 | default_error_file   | `default_error_file <path>`                    | ANY            | value |
 | index                | `index <filename-1> <filename-2> <filename-x>` | BLOCK_SERVER   | value |
-| log_level            | `log_level DEBUG\|INFO\|WARNING\|ERROR`     | BLOCK_GLOBAL   | value |
+| log_level            | `log_level DEBUG\|INFO\|WARNING\|ERROR`        | BLOCK_GLOBAL   | value |
